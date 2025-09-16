@@ -1,0 +1,12 @@
+{
+  "valid_keys": [
+    {
+      "key": "ABC-123",
+      "hwid": "machine-uuid-1"
+    },
+    {
+      "key": "XYZ-999",
+      "hwid": "machine-uuid-2"
+    }
+  ]
+}
